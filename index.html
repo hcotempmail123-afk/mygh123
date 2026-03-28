@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAIN // CYBER-COMMAND</title>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+	--bg: #0a0a0c;
+	--accent: #00ff9d; /* Rain Neon Green */
+	--ai-color: #00d4ff;
+	--osint-color: #ffea00;
+	--exploit-color: #ff0055;
+	--forensic-color: #9d00ff;
+	--glass: rgba(20, 20, 25, 0.85);
+	--border: rgba(0, 255, 157, 0.2);
+}
+
+body {
+	background-color: var(--bg);
+	background-image: 
+	radial-gradient(circle at 2px 2px, rgba(0, 255, 157, 0.05) 1px, transparent 0);
+	background-size: 40px 40px;
+	color: #e0e0e0;
+	font-family: 'Fira Code', monospace;
+	margin: 0;
+	padding: 30px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+/* Header & Glitch Effect for RAIN */
+header {
+	text-align: center;
+	margin-bottom: 40px;
+}
+
+.operator-name {
+	font-size: 2.5rem;
+	font-weight: 700;
+	color: var(--accent);
+	text-transform: uppercase;
+	letter-spacing: 5px;
+	text-shadow: 0 0 15px rgba(0, 255, 157, 0.5);
+	position: relative;
+}
+
+.status-bar {
+	font-size: 0.9rem;
+	color: #666;
+	margin-top: 5px;
+}
+
+/* Search Command */
+.cmd-search {
+	width: 100%;
+	max-width: 800px;
+	margin-bottom: 50px;
+	position: relative;
+}
+
+.cmd-search input {
+	width: 100%;
+	padding: 15px 20px;
+	background: var(--glass);
+	border: 1px solid var(--border);
+	border-left: 4px solid var(--accent);
+	color: var(--accent);
+	font-family: 'Fira Code';
+	font-size: 1rem;
+	outline: none;
+	box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Grid Layout (Kali Style) */
+.menu-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 25px;
+	width: 100%;
+	max-width: 1500px;
+}
+
+.menu-box {
+	background: var(--glass);
+	border: 1px solid var(--border);
+	border-radius: 4px;
+	padding: 20px;
+	transition: all 0.3s ease;
+	backdrop-filter: blur(10px);
+}
+
+.menu-box:hover {
+	border-color: var(--accent);
+	transform: translateY(-5px);
+	box-shadow: 0 5px 20px rgba(0, 255, 157, 0.1);
+}
+
+.menu-box h3 {
+	margin: 0 0 15px 0;
+	font-size: 1rem;
+	display: flex;
+	align-items: center;
+	text-transform: uppercase;
+	border-bottom: 1px solid var(--border);
+	padding-bottom: 10px;
+}
+
+/* Colors by Category */
+.ai h3 { color: var(--ai-color); }
+.osint h3 { color: var(--osint-color); }
+.web h3 { color: #ff00ff; }
+.forensic h3 { color: var(--forensic-color); }
+.exploit h3 { color: var(--exploit-color); }
+.password h3 { color: #00ffa2; }
+
+.tool-links {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 8px;
+}
+
+.tool-links a {
+	text-decoration: none;
+	color: #999;
+	font-size: 0.8rem;
+	padding: 6px 10px;
+	background: rgba(255, 255, 255, 0.03);
+	border-radius: 2px;
+	transition: 0.2s;
+	border-left: 2px solid transparent;
+}
+
+.tool-links a:hover {
+	color: #fff;
+	background: rgba(255, 255, 255, 0.1);
+	border-left-color: var(--accent);
+	padding-left: 14px;
+}
+
+.footer-info {
+	margin-top: 50px;
+	font-size: 0.7rem;
+	color: #444;
+	letter-spacing: 2px;
+}
+
+/* Custom Clock */
+.clock {
+	position: fixed;
+	bottom: 20px;
+	left: 20px;
+	color: var(--accent);
+	font-size: 0.8rem;
+	background: rgba(0,0,0,0.8);
+	padding: 5px 10px;
+	border: 1px solid var(--border);
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="operator-name">Operator: RAIN</div>
+<div class="status-bar">SYSTEM STATUS: <span style="color:var(--accent)">ENCRYPTED_ONLINE</span> // SESSION: 0x82A_RAIN</div>
+</header>
+
+<div class="cmd-search">
+<form action="https://www.google.com/search" method="get">
+<input type="text" name="q" placeholder="root@rain:~# execute_search --all" autofocus>
+</form>
+</div>
+
+<div class="menu-grid">
+
+<!-- [01] AI & LLM COMMAND -->
+<div class="menu-box ai">
+<h3>[01] AI Hub</h3>
+<div class="tool-links">
+<a href="https://aistudio.google.com/" target="_blank">Google Studio</a>
+<a href="https://chatgpt.com/" target="_blank">ChatGPT 4</a>
+<a href="https://chat.deepseek.com/" target="_blank">DeepSeek</a>
+<a href="https://gemini.google.com/" target="_blank">Gemini</a>
+<a href="https://claude.ai/" target="_blank">Claude Pro</a>
+<a href="https://grok.com/" target="_blank">Grok AI</a>
+<a href="https://perplexity.ai" target="_blank">Perplexity</a>
+<a href="https://poe.com" target="_blank">Poe</a>
+</div>
+</div>
+
+<!-- [02] INFORMATION GATHERING (KALI STYLE) -->
+<div class="menu-box osint">
+<h3>[02] Info Gathering</h3>
+<div class="tool-links">
+<a href="https://shodan.io" target="_blank">Shodan</a>
+<a href="https://censys.io" target="_blank">Censys</a>
+<a href="https://dnsdumpster.com/" target="_blank">DNS Dumpster</a>
+<a href="https://builtwith.com" target="_blank">BuiltWith</a>
+<a href="https://who.is" target="_blank">Who.is</a>
+<a href="https://hunter.io" target="_blank">Hunter.io</a>
+<a href="https://centralops.net" target="_blank">Central Ops</a>
+<a href="https://viewdns.info" target="_blank">ViewDNS</a>
+</div>
+</div>
+
+<!-- [03] DEEP OSINT & SOCIAL (REQUESTED) -->
+<div class="menu-box osint">
+<h3>[03] Deep OSINT</h3>
+<div class="tool-links">
+<a href="https://epieos.com/" target="_blank">Epieos (Email/Phone)</a>
+<a href="https://osint.be/" target="_blank">OSINT.be</a>
+<a href="https://osint.rocks/" target="_blank">OSINT Rocks</a>
+<a href="https://intelx.io/" target="_blank">IntelX</a>
+<a href="https://osintframework.com/" target="_blank">OSINT Framework</a>
+<a href="https://social-searcher.com/" target="_blank">Social Searcher</a>
+<a href="https://thatsthem.com/" target="_blank">ThatsThem</a>
+<a href="https://pimeyes.com/" target="_blank">PimEyes</a>
+</div>
+</div>
+
+<!-- [04] FORENSICS & METADATA (REQUESTED) -->
+<div class="menu-box forensic">
+<h3>[04] Forensics & Images</h3>
+<div class="tool-links">
+<a href="https://exiftool.org/" target="_blank">ExifTool Web</a>
+<a href="https://29a.ch/photo-forensics/" target="_blank">Forensically</a>
+<a href="https://tineye.com/" target="_blank">TinEye (Rev Image)</a>
+<a href="https://images.google.com/" target="_blank">Google Lens</a>
+<a href="https://yandex.com/images/" target="_blank">Yandex Image</a>
+<a href="https://fotoforensics.com/" target="_blank">FotoForensics</a>
+<a href="https://web.archive.org/" target="_blank">Wayback Machine</a>
+<a href="https://jimpl.com/" target="_blank">Jimpl Metadata</a>
+</div>
+</div>
+
+<!-- [05] WEB VULNERABILITY ANALYSIS -->
+<div class="menu-box web">
+<h3>[05] Web Analysis</h3>
+<div class="tool-links">
+<a href="https://securityheaders.com/" target="_blank">Security Headers</a>
+<a href="https://urlscan.io/" target="_blank">URLScan.io</a>
+<a href="https://ssllabs.com/" target="_blank">SSL Labs</a>
+<a href="https://pentest-tools.com/" target="_blank">Pentest-Tools</a>
+<a href="https://portswigger.net/burp" target="_blank">Burp Suite</a>
+<a href="https://owasp.org" target="_blank">OWASP</a>
+<a href="https://www.virustotal.com/" target="_blank">VirusTotal</a>
+<a href="https://beautifier.io/" target="_blank">JS Beautifier</a>
+</div>
+</div>
+
+<!-- [06] EXPLOITATION & PAYLOADS -->
+<div class="menu-box exploit">
+<h3>[06] Exploitation</h3>
+<div class="tool-links">
+<a href="https://www.revshells.com/" target="_blank">RevShells Gen</a>
+<a href="https://exploit-db.com" target="_blank">Exploit-DB</a>
+<a href="https://gtfobins.github.io/" target="_blank">GTFOBins</a>
+<a href="https://lolbas-project.github.io/" target="_blank">LOLBAS</a>
+<a href="https://cve.mitre.org/" target="_blank">CVE MITRE</a>
+<a href="https://cyberchef.io/" target="_blank">CyberChef</a>
+<a href="https://webhook.site" target="_blank">Webhook.site</a>
+<a href="https://ngrok.com" target="_blank">Ngrok</a>
+</div>
+</div>
+
+<!-- [07] PASSWORD ATTACKS -->
+<div class="menu-box password">
+<h3>[07] Passwords/Crypto</h3>
+<div class="tool-links">
+<a href="https://crackstation.net/" target="_blank">CrackStation</a>
+<a href="https://hashes.com/" target="_blank">Hashes.com</a>
+<a href="https://md5decrypt.net/" target="_blank">MD5/SHA Decrypt</a>
+<a href="https://jwt.io/" target="_blank">JWT.io</a>
+<a href="https://base64decode.org" target="_blank">Base64</a>
+<a href="https://dcode.fr" target="_blank">dCode.fr</a>
+<a href="https://haveibeenpwned.com/" target="_blank">HIBP</a>
+<a href="https://passwordmonster.com/" target="_blank">Pass Strength</a>
+</div>
+</div>
+
+<!-- [08] PERSONAL BOOKMARKS -->
+<div class="menu-box" style="border-color: orange;">
+<h3 style="color: orange;">[08] Rain's Vault</h3>
+<div class="tool-links">
+<a href="https://github.com" target="_blank">My GitHub</a>
+<a href="https://linkedin.com" target="_blank">LinkedIn</a>
+<a href="https://tryhackme.com" target="_blank">TryHackMe</a>
+<a href="https://hackthebox.com" target="_blank">HackTheBox</a>
+<a href="#" style="border: 1px dashed #555;">+ Custom 1</a>
+<a href="#" style="border: 1px dashed #555;">+ Custom 2</a>
+<a href="#" style="border: 1px dashed #555;">+ Custom 3</a>
+<a href="#" style="border: 1px dashed #555;">+ Custom 4</a>
+</div>
+</div>
+
+</div>
+
+<div class="footer-info">
+RAIN_DASHBOARD_V3.0 // ENCRYPTION: AES-256 // UNAUTHORIZED ACCESS IS PROHIBITED
+</div>
+
+<div class="clock" id="clock">00:00:00</div>
+
+<script>
+function updateClock() {
+	const now = new Date();
+	document.getElementById('clock').innerText = 'ST-TIME: ' + now.toLocaleTimeString('en-GB');
+}
+setInterval(updateClock, 1000);
+updateClock();
+</script>
+</body>
+</html>
